@@ -1,0 +1,2 @@
+# prima-analisi-python
+esercizio
