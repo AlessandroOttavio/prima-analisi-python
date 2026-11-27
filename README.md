@@ -4,7 +4,7 @@ esercizio
 
 
 
-\# Prima analisi con Python
+# Prima analisi con Python
 
 
 
@@ -14,25 +14,25 @@ Analizza dati di vendita inventati relativi a cinque giorni.
 
 
 
-\## Cosa fa
+## Cosa fa
 
 
 
-\- Calcola il totale delle vendite.
+- Calcola il totale delle vendite.
 
-\- Calcola la media giornaliera.
+- Calcola la media giornaliera.
 
-\- Individua il giorno con le vendite più alte.
-
-
-
-\## Requisiti
+- Individua il giorno con le vendite più alte.
 
 
 
-\- Python 3
+## Requisiti
 
-\- Jupyter Notebook
+
+
+- Python 3
+
+- Jupyter Notebook
 
 
 
@@ -40,19 +40,19 @@ Non servono librerie Python aggiuntive per l'analisi.
 
 
 
-\## Come eseguirlo
+## Come eseguirlo
 
 
 
-1\. Scarica o clona questa repository.
+1. Scarica o clona questa repository.
 
-2\. Apri analisi\_vendite.ipynb in Jupyter Notebook.
+2. Apri analisi\_vendite.ipynb in Jupyter Notebook.
 
-3\. Esegui le celle dall'alto verso il basso.
+3. Esegui le celle dall'alto verso il basso.
 
 
 
-\## Dati
+## Dati
 
 
 
